@@ -1,0 +1,14 @@
+version: "3.1"
+
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+model_groups:
+  - id: openai-gpt-4o
+    models:
+      - provider: openai
+        model: gpt-4o
+  - id: openai-embeddings
+    models:
+      - provider: openai
+        model: text-embedding-3-small

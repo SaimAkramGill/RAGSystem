@@ -1,0 +1,5 @@
+flows:
+  agentic_search:
+    description: Search the knowledge base for technical information.
+    steps:
+      - action: action_agentic_rag

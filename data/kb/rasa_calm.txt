@@ -1,0 +1,4 @@
+Rasa CALM (Conversational AI with Language Models) is a new approach to building AI assistants.
+Unlike NLU-based assistants that rely on intents, CALM uses business logic (Flows) and LLMs to understand user goals.
+It simplifies the developer experience by removing the need for hundreds of stories and intents.
+Rasa Pro provides Enterprise features for CALM, including security, scale, and observability.

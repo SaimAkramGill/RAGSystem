@@ -1,0 +1,24 @@
+Rasa Pro: The Enterprise Standard for Conversational AI
+=====================================================
+
+1. Overview
+-----------
+Rasa Pro is the commercial extension of the Rasa Open Source framework. It is designed for enterprises building mission-critical AI assistants. It includes advanced features for security, observability, and CALM (Conversational AI with Language Models).
+
+2. Key Features
+---------------
+- **CALM (Conversational AI with Language Models)**: A new paradigm that replaces intents and stories with Flows and Business Logic.
+- **Enterprise Security**: Includes PII redaction, role-based access control, and vulnerability scanning.
+- **Analytics & Observability**: Real-time tracing of conversation flows to debug issues instantly.
+- **Spaces**: A collaborative UI for non-technical team members to review and annotate conversations.
+
+3. Architecture
+---------------
+Rasa Pro runs as a drop-in replacement for the standard Rasa server. It connects to:
+- **Action Server**: For executing Python code and business logic.
+- **Vector Database (e.g., Qdrant)**: For RAG (Retrieval Augmented Generation).
+- **LLM Provider (e.g., OpenAI)**: For dynamic conversation management.
+
+4. Licensing
+------------
+Rasa Pro requires a valid license key (JWT format) to run. This key must be set in the `RASA_LICENSE` environment variable.

@@ -1,0 +1,14 @@
+version: "3.1"
+
+slots:
+  rag_query:
+    type: text
+    mappings:
+      - type: custom
+  rag_response:
+    type: text
+    mappings:
+      - type: custom
+
+actions:
+  - action_agentic_rag

@@ -1,0 +1,24 @@
+Understanding CALM (Conversational AI with Language Models)
+=========================================================
+
+1. What is CALM?
+----------------
+CALM stands for Conversational AI with Language Models. It is Rasa's next-generation engine that combines the determinism of business logic with the flexibility of Large Language Models (LLMs).
+
+2. How CALM Works
+-----------------
+Instead of defining rigid "Stories" and "Intents" for every possible turn, CALM uses:
+- **Flows**: High-level descriptions of business processes (e.g., "Transfer Money", "Book Flight").
+- **LLM Command Generator**: An LLM (like GPT-4) that dynamically decides which Flow to start or step to take based on the user's input.
+
+3. Flow Components
+------------------
+- **Steps**: The individual actions in a flow (e.g., `collect`, `action`, `call`).
+- **Slots**: Variables to store user information during the flow.
+- **Policies**: The `FlowPolicy` manages the execution of flows.
+
+4. Benefits over NLU
+--------------------
+- **No more training interaction data**: You don't need thousands of example conversations.
+- **Handles digressions automatically**: If a user changes the topic (e.g., asks "Why do you need my email?" while booking), CALM handles the interruption and returns to the flow naturally.
+- **Visual Builder**: Flows can be designed visually in Rasa Studio.
